@@ -1,0 +1,49 @@
+.api-page {
+  background: #f5f7fa;
+  min-height: calc(100vh - 80px);
+  padding: 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.selector {
+  margin-bottom: 20px;
+}
+
+.selector select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.api-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 350px;
+  margin-bottom: 20px;
+}
+
+.api-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.foto-turistica {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 500px;
+}
+
+.foto-turistica img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}

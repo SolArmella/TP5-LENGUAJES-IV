@@ -15,6 +15,9 @@ function Navbar() {
         <li>
           <Link to="/contacto">Contacto</Link>
         </li>
+        <li>
+          <Link to="/api">API</Link> {/* 👈 Nuevo link */}
+        </li>
       </ul>
     </nav>
   );
